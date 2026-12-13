@@ -196,11 +196,6 @@ python manage.py test
 
 ---
 
-## Default Admin Credentials (Development)
 
-```
-Email:    admin@gmail.com
-Password: admin123
-```
 
 > Change these immediately in any non-local environment.
